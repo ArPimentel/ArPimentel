@@ -16,3 +16,6 @@ Technicien support informatique N1 bilingue français-espagnol, en reconversion 
 - **appiOs** — application iOS, Apple Foundation Program (Simplon, 2023)
 - **Spring-Security-JPA** — authentification Spring Security, JPA/Hibernate, MySQL
 - **Projet personnel domotique** — mobilier motorisé et domotique maison
+
+## Curiosités
+Domotique en autodidacte : j'aime comprendre comment les objets du quotidien peuvent être automatisés. Je partage quelques-uns de mes essais sur TikTok : [mes essais domotique](https://www.tiktok.com/@mova_motion)
