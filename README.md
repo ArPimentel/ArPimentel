@@ -35,6 +35,7 @@
 <a href="https://github.com/ArPimentel/ScheduleMaster"><img src="assets/card-schedulemaster.svg" alt="ScheduleMaster" width="49%" /></a>
 
 **[▶ Voir ChefCompass en ligne](https://arpimentel.github.io/ChefCompass/)**
+<br>**[Voir mon portfolio](https://arpimentel.github.io/portfolio/)**
 
 </div>
 
