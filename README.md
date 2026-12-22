@@ -29,13 +29,13 @@
 
 <div align="center">
 
-<a href="https://github.com/ArPimentel/ChefCompass"><img src="assets/card-chefcompass.svg" alt="ChefCompass" width="49%" /></a>
+<a href="https://github.com/ArPimentel/ChefCompass-frontend"><img src="assets/card-chefcompass.svg" alt="ChefCompass" width="49%" /></a>
 <a href="https://github.com/ArPimentel/GameMatch-iOS"><img src="assets/card-gamematch-ios.svg" alt="GameMatch-iOS" width="49%" /></a>
 
-<a href="https://github.com/ArPimentel/ScheduleMaster"><img src="assets/card-schedulemaster.svg" alt="ScheduleMaster" width="49%" /></a>
 
-**[▶ Voir ChefCompass en ligne](https://arpimentel.github.io/ChefCompass/)**
-<br>**[Voir mon portfolio](https://arpimentel.github.io/portfolio/)**
+
+**[ChefCompass-frontend](https://github.com/ArPimentel/ChefCompass-frontend)** · **[ChefCompass-backend](https://github.com/ArPimentel/ChefCompass-backend)** (backend non encore déployé) · **[▶ Démo ChefCompass](https://arpimentel.github.io/ChefCompass/)**
+<br>**[portfolio](https://github.com/ArPimentel/portfolio)** · **[Voir mon portfolio](https://arpimentel.github.io/portfolio/)** · **[GameMatch-iOS](https://github.com/ArPimentel/GameMatch-iOS)**
 
 </div>
 
