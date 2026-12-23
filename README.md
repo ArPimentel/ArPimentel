@@ -34,7 +34,7 @@
 
 
 
-**[ChefCompass-frontend](https://github.com/ArPimentel/ChefCompass-frontend)** · **[ChefCompass-backend](https://github.com/ArPimentel/ChefCompass-backend)** (backend non encore déployé) · **[▶ Démo ChefCompass](https://arpimentel.github.io/ChefCompass/)**
+**[ChefCompass-frontend](https://github.com/ArPimentel/ChefCompass-frontend)** · **[ChefCompass-backend](https://github.com/ArPimentel/ChefCompass-backend)** (backend non encore déployé) · **[▶ Démo ChefCompass](https://chef-compass-lille.web.app/)**
 <br>**[portfolio](https://github.com/ArPimentel/portfolio)** · **[Voir mon portfolio](https://arpimentel.github.io/portfolio/)** · **[GameMatch-iOS](https://github.com/ArPimentel/GameMatch-iOS)**
 
 </div>
