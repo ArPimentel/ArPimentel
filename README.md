@@ -34,7 +34,7 @@
 
 
 
-**[ChefCompass-frontend](https://github.com/ArPimentel/ChefCompass-frontend)** · **[ChefCompass-backend](https://github.com/ArPimentel/ChefCompass-backend)** (site déployé sur Firebase : https://chef-compass-lille.web.app/ · API Render en ligne · code backend Spring Boot séparé) · **[▶ Site ChefCompass déployé sur Firebase](https://chef-compass-lille.web.app/)**
+**[ChefCompass-frontend](https://github.com/ArPimentel/ChefCompass-frontend)** · **[ChefCompass-backend](https://github.com/ArPimentel/ChefCompass-backend)** (site déployé sur Firebase : https://chef-compass.fr/ · API Render en ligne · code backend Spring Boot séparé) · **[▶ Site ChefCompass déployé sur Firebase](https://chef-compass.fr/)**
 <br>**[portfolio](https://github.com/ArPimentel/portfolio)** · **[Voir mon portfolio](https://arpimentel.github.io/portfolio/)** · **[GameMatch-iOS](https://github.com/ArPimentel/GameMatch-iOS)**
 
 </div>
