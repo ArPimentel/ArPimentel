@@ -29,12 +29,12 @@
 
 <div align="center">
 
-<a href="https://github.com/ArPimentel/ChefCompass-frontend"><img src="assets/card-chefcompass.svg" alt="Chefs' Compass" width="49%" /></a>
+<a href="https://github.com/ArPimentel/ChefCompass"><img src="assets/card-chefcompass.svg" alt="Chefs' Compass" width="49%" /></a>
 <a href="https://github.com/ArPimentel/GameMatch-iOS"><img src="assets/card-gamematch-ios.svg" alt="GameMatch-iOS" width="49%" /></a>
 
 
 
-**[ChefCompass-frontend](https://github.com/ArPimentel/ChefCompass-frontend)** · **[ChefCompass-backend](https://github.com/ArPimentel/ChefCompass-backend)** (site déployé sur Firebase : https://chef-compass.fr/ · API Render en ligne · code backend Spring Boot séparé) · **[▶ Site Chefs' Compass déployé sur Firebase](https://chef-compass.fr/)**
+**[ChefCompass](https://github.com/ArPimentel/ChefCompass)** · **[ChefCompass-backend](https://github.com/ArPimentel/ChefCompass-backend)** (site déployé sur Firebase : https://chef-compass.fr/ · API Render en ligne · code backend Spring Boot séparé) · **[▶ Site Chefs' Compass déployé sur Firebase](https://chef-compass.fr/)**
 <br>**[portfolio](https://github.com/ArPimentel/portfolio)** · **[Voir mon portfolio](https://arpimentel.github.io/portfolio/)** · **[GameMatch-iOS](https://github.com/ArPimentel/GameMatch-iOS)**
 
 </div>
